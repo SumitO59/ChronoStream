@@ -1,0 +1,17 @@
+faster-whisper
+opencv-python
+pytesseract
+sentence-transformers
+chromadb
+flet
+yt-dlp
+python-dotenv
+numpy
+Pillow
+imagehash
+scikit-image
+ollama
+easyocr
+scikit-learn
+python-vlc
+flet-video==0.85.3
